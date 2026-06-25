@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Database
+*.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Reports
+reports/*.csv
+
+# OS Files
+Thumbs.db
+.DS_Store
